@@ -129,7 +129,7 @@ st.markdown(
 APP_FOLDER = Path(__file__).resolve().parent
 
 SYSTEM_FILE_CANDIDATES = [
-    APP_FOLDER / "data" / 'Summary_System.xlsx',
+    APP_FOLDER / "data" / 'Summary_System_Summer.xlsx',
     APP_FOLDER / "data" / 'Summary_System.csv',
     APP_FOLDER / 'Summary System.xlsx',
     APP_FOLDER / 'Summary System.csv',
