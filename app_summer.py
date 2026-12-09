@@ -136,7 +136,7 @@ SYSTEM_FILE_CANDIDATES = [
 ]
 
 ROUTE_PROFILE_FILE_CANDIDATES = [
-    APP_FOLDER / "data" / 'RouteProfile.xlsx',
+    APP_FOLDER / "data" / 'RouteProfile_Summer.xlsx',
     APP_FOLDER / "data" / 'Route Profile.xlsx',
     APP_FOLDER / 'RouteProfile.xlsx',
     APP_FOLDER / 'Route Profile.xlsx',
